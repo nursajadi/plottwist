@@ -1,0 +1,22 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+
+# Test run output: screenshots, traces, videos, HAR files and saved login sessions
+# (TestResults/artifacts/.auth/*.json contain live auth tokens — never commit them)
+TestResults/
+
+# Machine-local secrets. Copy Config/appsettings.local.example.json to create it.
+Config/appsettings.local.json
+appsettings.local.json
+
+# Extra safety
+**/.auth/
+*.har
+.env
